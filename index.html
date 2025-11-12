@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>iTechSpec Ltd | 2D & 3D CAD Specialists</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="iTechSpec Ltd provides professional 2D and 3D CAD drawings across architectural, mechanical, MEP and industrial sectors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo.png">
+  <style>
+    :root {
+      --bg:#050816; --bg-alt:#0b1020; --accent:#00d1ff; --accent-2:#5b2cff;
+      --text:#f7f7ff; --muted:#a5afc6; --line:rgba(255,255,255,.08);
+      --radius:1.4rem;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Poppins',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:radial-gradient(circle at top,#151c3a 0,#050816 50%);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+    .navbar{position:sticky;top:0;z-index:20;background:linear-gradient(to bottom,rgba(5,8,22,.95),rgba(5,8,22,.7));backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+    .brand img{height:38px;width:auto}
+    .nav-links{display:flex;gap:1.2rem;text-transform:uppercase;letter-spacing:.12em;font-size:.9rem}
+    .nav-cta{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:999px;border:1px solid rgba(0,209,255,.5);background:radial-gradient(circle at top left,rgba(0,209,255,.2),rgba(5,8,22,.9));font-size:.8rem;letter-spacing:.16em}
+    .hero{padding:3rem 0 3.2rem}
+    .grid-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;align-items:center}
+    @media(max-width:900px){.grid-hero{grid-template-columns:1fr}}
+    .title{font-size:clamp(2.2rem,4vw,3rem);line-height:1.15;margin:.6rem 0 1rem;font-weight:600}
+    .title span{background:linear-gradient(90deg,#00d1ff,#6a5bff,#ff7ce5);-webkit-background-clip:text;color:transparent}
+    .sub{font-size:.98rem;color:var(--muted);max-width:600px;margin-bottom:1.4rem}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.3rem;border-radius:999px;border:1px solid transparent;cursor:pointer;font-weight:500}
+    .btn.primary{background:radial-gradient(circle at top left,#00d1ff,#5b2cff)}
+    .visual{border:1px solid var(--line);border-radius:var(--radius);padding:1rem;background:radial-gradient(circle at top left,rgba(0,209,255,.3),rgba(11,16,32,.98))}
+    .frame{overflow:hidden;border-radius:1rem;border:1px solid rgba(255,255,255,.12)}
+    section{padding:3rem 0}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+    @media(max-width:900px){.cards{grid-template-columns:1fr}}
+    .card{border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;background:radial-gradient(circle at top left,rgba(0,209,255,.12),#050816)}
+    footer{border-top:1px solid var(--line);text-align:center;color:#a5afc6;padding:1.2rem 0 2rem;font-size:.85rem}
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="{'assets/logo.png' if true else 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMjAgMTYwJz4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSdnJyB4MT0nMCcgeTE9JzAnIHgyPScxJyB5Mj0nMSc+CjxzdG9wIG9mZnNldD0nMCcgc3RvcC1jb2xvcj0nIzAwZDFmZicvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nIzViMmNmZicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0nMTAwJScgaGVpZ2h0PScxMDAlJyBmaWxsPScjMDUwODE2Jy8+CjxnIGZpbGw9J25vbmUnIHN0cm9rZT0ndXJsKCNnKScgc3Ryb2tlLXdpZHRoPScyJz4KPHJlY3QgeD0nNjQuMCcgeT0nMzIuMCcgd2lkdGg9JzE5Mi4wJyBoZWlnaHQ9Jzk2LjAnIHJ4PSc2LjQnLz4KPC9nPgo8dGV4dCB4PSc1MCUnIHk9JzUyJScgZmlsbD0nI2NmZTlmZicgZm9udC1mYW1pbHk9J1BvcHBpbnMsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5pVGVjaFNwZWM8L3RleHQ+Cjwvc3ZnPg=='}" alt="iTechSpec Ltd logo" />
+        <span>iTechSpec Ltd</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#sectors">Sectors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">✉ Contact us</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container grid-hero">
+        <div>
+          <div style="display:inline-flex;gap:.5rem;align-items:center;padding:.22rem .7rem;border:1px solid var(--line);border-radius:999px;color:#a5afc6;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;">
+            <span style="width:8px;height:8px;border-radius:999px;background:radial-gradient(circle,#00ffdd,#00d1ff 60%,#5b2cff)"></span>
+            Precision CAD for every sector
+          </div>
+          <h1 class="title">2D & 3D CAD drawings<br/>by <span>iTechSpec Ltd</span></h1>
+          <p class="sub">Accurate, production-ready CAD drawings for architects, engineers, contractors and fabricators — from concept layouts to fully detailed fabrication packs.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap">
+            <a class="btn primary" href="#contact">Request a quote →</a>
+            <a class="btn" style="border:1px solid var(--line);background:rgba(14,22,48,.9);color:#a5afc6" href="#sectors">View sectors served</a>
+          </div>
+        </div>
+        <aside class="visual">
+          <div class="frame">
+            <img src="{'assets/hero.png' if true else 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNjAwIDkwMCc+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0nZycgeDE9JzAnIHkxPScwJyB4Mj0nMScgeTI9JzEnPgo8c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyMwMGQxZmYnLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyM1YjJjZmYnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsbD0nIzA1MDgxNicvPgo8ZyBmaWxsPSdub25lJyBzdHJva2U9J3VybCgjZyknIHN0cm9rZS13aWR0aD0nMTMnPgo8cmVjdCB4PSczMjAuMCcgeT0nMTgwLjAnIHdpZHRoPSc5NjAuMCcgaGVpZ2h0PSc1NDAuMCcgcng9JzMyLjAnLz4KPC9nPgo8dGV4dCB4PSc1MCUnIHk9JzUyJScgZmlsbD0nI2NmZTlmZicgZm9udC1mYW1pbHk9J1BvcHBpbnMsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEzMycgdGV4dC1hbmNob3I9J21pZGRsZSc+M0QgQ0FEIFJlbmRlcjwvdGV4dD4KPC9zdmc+'}" alt="Rendered 3D CAD facility — iTechSpec" />
+          </div>
+          <div style="font-size:.78rem;color:#a5afc6;margin-top:.5rem;">3D coordination model combining architectural, mechanical and MEP services.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>Your flexible CAD partner</h2>
+        <p class="sub">We support design teams with clear CAD information that integrates seamlessly into your workflows. We adhere to your standards for layers, naming conventions and sheet setups.</p>
+        <div class="cards">
+          <div class="card">
+            <strong>Core capabilities</strong>
+            <ul style="margin:.6rem 0 0; padding-left:1rem; line-height:1.9; color:#a5afc6">
+              <li>2D CAD drafting & as‑builts</li>
+              <li>3D modelling & coordination</li>
+              <li>Architectural layouts & details</li>
+              <li>Mechanical & industrial drawings</li>
+              <li>MEP & building services</li>
+              <li>Drawing registers & issue control</li>
+            </ul>
+          </div>
+          <div class="card">
+            <strong>Turnaround</strong>
+            <p style="color:#a5afc6;margin-top:.5rem;">Rapid delivery and flexible engagement to match project timelines.</p>
+          </div>
+          <div class="card">
+            <strong>Quality</strong>
+            <p style="color:#a5afc6;margin-top:.5rem;">Clash‑aware, production‑ready outputs with strict layer discipline.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sectors">
+      <div class="container">
+        <h2>CAD support across all fields</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="frame">
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAwIDY3NSc+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0nZycgeDE9JzAnIHkxPScwJyB4Mj0nMScgeTI9JzEnPgo8c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyMwMGQxZmYnLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyM1YjJjZmYnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsbD0nIzA1MDgxNicvPgo8ZyBmaWxsPSdub25lJyBzdHJva2U9J3VybCgjZyknIHN0cm9rZS13aWR0aD0nMTAnPgo8cmVjdCB4PScyNDAuMCcgeT0nMTM1LjAnIHdpZHRoPSc3MjAuMCcgaGVpZ2h0PSc0MDUuMCcgcng9JzI0LjAnLz4KPC9nPgo8dGV4dCB4PSc1MCUnIHk9JzUyJScgZmlsbD0nI2NmZTlmZicgZm9udC1mYW1pbHk9J1BvcHBpbnMsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEwMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+UGxhbnMgwrcgRWxldmF0aW9ucyDCtyBTZWN0aW9uczwvdGV4dD4KPC9zdmc+" alt="Plans, elevations & sections" />
+            </div>
+            <h3 style="margin-top:.6rem">Plans, elevations & sections</h3>
+            <p style="color:#a5afc6">Clean GA drawings, elevations and sections from concept through to construction issue.</p>
+          </div>
+          <div class="card">
+            <div class="frame">
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAwIDY3NSc+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0nZycgeDE9JzAnIHkxPScwJyB4Mj0nMScgeTI9JzEnPgo8c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyMwMGQxZmYnLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyM1YjJjZmYnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsbD0nIzA1MDgxNicvPgo8ZyBmaWxsPSdub25lJyBzdHJva2U9J3VybCgjZyknIHN0cm9rZS13aWR0aD0nMTAnPgo8cmVjdCB4PScyNDAuMCcgeT0nMTM1LjAnIHdpZHRoPSc3MjAuMCcgaGVpZ2h0PSc0MDUuMCcgcng9JzI0LjAnLz4KPC9nPgo8dGV4dCB4PSc1MCUnIHk9JzUyJScgZmlsbD0nI2NmZTlmZicgZm9udC1mYW1pbHk9J1BvcHBpbnMsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEwMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+M0QgQXNzZW1ibHk8L3RleHQ+Cjwvc3ZnPg==" alt="3D assemblies & fabrication" />
+            </div>
+            <h3 style="margin-top:.6rem">3D assemblies & fabrication</h3>
+            <p style="color:#a5afc6">Detailed assemblies, part drawings, BOMs and workshop packs.</p>
+          </div>
+          <div class="card">
+            <div class="frame">
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAwIDY3NSc+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0nZycgeDE9JzAnIHkxPScwJyB4Mj0nMScgeTI9JzEnPgo8c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyMwMGQxZmYnLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyM1YjJjZmYnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsbD0nIzA1MDgxNicvPgo8ZyBmaWxsPSdub25lJyBzdHJva2U9J3VybCgjZyknIHN0cm9rZS13aWR0aD0nMTAnPgo8cmVjdCB4PScyNDAuMCcgeT0nMTM1LjAnIHdpZHRoPSc3MjAuMCcgaGVpZ2h0PSc0MDUuMCcgcng9JzI0LjAnLz4KPC9nPgo8dGV4dCB4PSc1MCUnIHk9JzUyJScgZmlsbD0nI2NmZTlmZicgZm9udC1mYW1pbHk9J1BvcHBpbnMsIEFyaWFsLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEwMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+TUVQIENvb3JkaW5hdGlvbjwvdGV4dD4KPC9zdmc+" alt="MEP coordination" />
+            </div>
+            <h3 style="margin-top:.6rem">Services coordination models</h3>
+            <p style="color:#a5afc6">Clash‑aware routing and clear coordination drawings for site install.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Request a CAD quotation</h2>
+        <div class="cards" style="grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr)">
+          <form class="card" onsubmit="event.preventDefault(); alert('Thanks — connect this form to your email/CRM to receive enquiries.');">
+            <label for="name">Name *</label>
+            <input id="name" name="name" required placeholder="Your full name" />
+            <label for="email" style="margin-top:.6rem">Email *</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            <label for="phone" style="margin-top:.6rem">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="07931780048" />
+            <label for="msg" style="margin-top:.6rem">Project details *</label>
+            <textarea id="msg" name="msg" required placeholder="Outline scope, drawing count, deadlines and any standards." style="min-height:120px"></textarea>
+            <button class="btn primary" type="submit" style="margin-top:.8rem;width:100%">Send enquiry</button>
+          </form>
+          <aside class="card" style="color:#a5afc6">
+            <p>Prefer to reach out directly?</p>
+            <p style="margin-top:.4rem">↳ Email: <a href="mailto:pally186k@hotmail.com">pally186k@hotmail.com</a><br/>↳ Phone: <a href="tel:+447931780048">07931780048</a><br/>↳ Web: <a href="https://pally186k.github.io/iTechSpec-Ltd/">pally186k.github.io/iTechSpec-Ltd/</a></p>
+            <p style="margin-top:1rem">Helpful for quoting:</p>
+            <ul style="margin:.3rem 0 0; padding-left:1rem; line-height:1.9">
+              <li>Example drawings or mark‑ups (PDF, DWG, sketches)</li>
+              <li>Required formats (DWG, DXF, IFC, PDF)</li>
+              <li>Deadlines and phases</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> iTechSpec Ltd. All rights reserved.</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
